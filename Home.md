@@ -4,6 +4,7 @@ Link naar [Google](https://google.com)
 
 Link naar <https://www.graduaatprogrammeren.be>
 
-[[Test]] bestaat niet
+[[Test]] bestaat niet.
 
-[[Contact]] bestaat wel
+[[Contact]] bestaat wel.
+
